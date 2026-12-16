@@ -26,7 +26,6 @@ brew "zoxide"                         # cd replacement
 
 # desktop apps ----------------------------------------------- #
 
-cask "nikitabobko/tap/aerospace"      # tiling window manager
 cask "bitwarden"                      # password manager
 # cask "bricklink-studio"               # lego moc designer
 # cask "discord"                        # digital community client
@@ -35,7 +34,6 @@ cask "obsidian"                       # note manager
 cask "petrichor"                      # local music player
 # cask "qobuz"                          # music streamer and shop
 # cask "qobuz-downloader"               # qobuz download manager
-brew "FelixKratz/formulae/sketchybar" # menubar replacement
 cask "tailscale-app"                  # homelab network manager
 cask "tidal"                          # music streamer
 # cask "visigrid/tap/visigrid"          # local spreadsheet engine
