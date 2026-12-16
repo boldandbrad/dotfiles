@@ -49,11 +49,11 @@ crust = "#11111b"
 
 [hostname]
 format = "[$hostname]($style) [running](overlay0) "
-style = "bold pink"
+style = "pink"
 
 [os]
 disabled = false
-style = "bold maroon"
+style = "maroon"
 
 [os.symbols]
 Macos = "macOS"
@@ -62,61 +62,61 @@ Macos = "macOS"
 disabled = false
 show_always = true
 format = " [as](overlay0) [$user]($style)"
-style_user = "bold mauve"
+style_user = "mauve"
 
 [shell]
 disabled = false
 format = " [via](overlay0) [$indicator]($style)"
-style = "bold lavender"
+style = "lavender"
 
 [directory]
 format = " [at](overlay0) ($read_only_style)[$path]($style)"
-style = "bold blue"
+style = "blue"
 read_only = "!"
 
 [git_branch]
 format = " [on](overlay0) [$branch(:$remote_branch)]($style)"
-style = "bold green"
+style = "green"
 
 [git_status]
 format = " ([with](overlay0) [$modified]($style))"
-style = "bold yellow"
+style = "yellow"
 modified = "changes"
 
 # languages -------------------------------------------------- #
 
 [bun]
 format = " [|](overlay0) bun [$version]($style)"
-style = "bold pink"
+style = "pink"
 
 [golang]
 format = " [|](overlay0) go [$version]($style)"
-style = "bold blue"
+style = "blue"
 
 [lua]
 format = " [|](overlay0) lua [$version]($style)"
-style = "bold yellow"
+style = "yellow"
 
 [python]
 format = " [|](overlay0) python [$version]($style)"
-style = "bold green"
+style = "green"
 
 [ruby]
 format = " [|](overlay0) ruby [$version]($style)"
-style = "bold red"
+style = "red"
 
 [rust]
 format = " [|](overlay0) ruby [$version]($style)"
-style = "bold red"
+style = "red"
 
 # prompt character ------------------------------------------- #
 
 [character]
-success_symbol = "[>](bold green)"
-error_symbol = "[!](bold red)"
-vimcmd_symbol = "[|](bold blue)"
-vimcmd_visual_symbol = "[\\[](bold mauve)"
-vimcmd_replace_symbol = "[_](bold blue)"
-vimcmd_replace_one_symbol = "[_](bold blue)"
+success_symbol = "[>](green)"
+error_symbol = "[!](red)"
+vimcmd_symbol = "[|](blue)"
+vimcmd_visual_symbol = "[\\[](mauve)"
+vimcmd_replace_symbol = "[_](blue)"
+vimcmd_replace_one_symbol = "[_](blue)"
 
 # TODO: add command execution time to right prompt
