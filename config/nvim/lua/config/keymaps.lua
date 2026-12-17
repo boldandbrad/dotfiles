@@ -22,13 +22,12 @@ keymap("n", "[q", "<cmd>cprev<cr>", { desc = "Previous quickfix" })
 keymap("n", "]q", "<cmd>cnext<cr>", { desc = "Next quickfix" })
 
 -- line
--- ctrl+alt is used to avoid conflict with aerospace focus
-keymap("n", "<CA-j>", "<cmd>m .+1<cr>==", { desc = "Move line down" })
-keymap("n", "<CA-k>", "<cmd>m .-2<cr>==", { desc = "Move line up" })
-keymap("i", "<CA-j>", "<esc><cmd>m .+1<cr>==gi", { desc = "Move line down" })
-keymap("i", "<CA-k>", "<esc><cmd>m .-2<cr>==gi", { desc = "Move line up" })
-keymap("v", "<CA-j>", "<cmd>m '>+1<cr>gv=gv", { desc = "Move selection down" })
-keymap("v", "<CA-k>", "<cmd>m '<-2<cr>gv=gv", { desc = "Move selection up" })
+keymap("n", "<A-j>", "<cmd>m .+1<cr>==", { desc = "Move line down" })
+keymap("n", "<A-k>", "<cmd>m .-2<cr>==", { desc = "Move line up" })
+keymap("i", "<A-j>", "<esc><cmd>m .+1<cr>==gi", { desc = "Move line down" })
+keymap("i", "<A-k>", "<esc><cmd>m .-2<cr>==gi", { desc = "Move line up" })
+keymap("v", "<A-j>", "<cmd>m '>+1<cr>gv=gv", { desc = "Move selection down" })
+keymap("v", "<A-k>", "<cmd>m '<-2<cr>gv=gv", { desc = "Move selection up" })
 keymap("v", "<", "<gv", { desc = "Indent left and keep selection" })
 keymap("v", ">", ">gv", { desc = "Indent right and keep selection" })
 
