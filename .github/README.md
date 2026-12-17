@@ -1,6 +1,6 @@
 # 🏠 boldandbrad's humble dotfiles
 
-![screenshot](./assets/desktop_2026-01-10.png)
+![screenshot](./assets/desktop_2026-12-16.png)
 
 ---
 
