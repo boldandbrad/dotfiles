@@ -5,7 +5,7 @@
 # terminal apps and packages --------------------------------- #
 
 # brew "bitwarden-cli"                  # password manager
-# brew "bjarneo/cliamp/cliamp"          # music player/streamer
+brew "bjarneo/cliamp/cliamp"          # music player/streamer
 brew "cookcli"                        # recipe manager
 brew "eza"                            # ls replacement
 brew "fd"                             # find alternative
@@ -20,7 +20,6 @@ brew "opencode"                       # ai coding agent
 # brew "presenterm"                     # markdown presenter
 brew "ripgrep"                        # grep alternative
 brew "boldandbrad/tap/slinky"         # dotfile manager
-brew "boldandbrad/tap/spin"           # last.fm scrobbler
 brew "starship"                       # shell prompt engine
 brew "zoxide"                         # cd replacement
 
@@ -31,7 +30,6 @@ cask "bitwarden"                      # password manager
 # cask "discord"                        # digital community client
 cask "ghostty"                        # terminal emulator
 cask "obsidian"                       # note manager
-cask "petrichor"                      # local music player
 # cask "qobuz"                          # music streamer and shop
 # cask "qobuz-downloader"               # qobuz download manager
 cask "tailscale-app"                  # homelab network manager
