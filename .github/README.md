@@ -126,7 +126,7 @@ Make neovim (launched in Ghostty) the default application for text files (option
 
 ## 🛠️ Maintain
 
-To make system maintanence simpler after unpacking, a handful of convenient cli
+To make system maintenance simpler after unpacking, a handful of convenient cli
 tools are provided. See [bin](../bin/README.md) for more details.
 
 | Command  | Description                               |
@@ -138,76 +138,6 @@ tools are provided. See [bin](../bin/README.md) for more details.
 ---
 
 <a id="inspiration"></a>
-
-## 📚 Learnings
-
-Some quick backstory...
-
-I got my first personal laptop in 2013: a beefy mid-2012 13-inch MacBook Pro
-that carried me through college and beyond. To that point the only computers I
-had ever used were the Windows XP/Vista/7 desktops available to me at home and
-at school. When I finally got the MacBook, OSX opened my eyes to a world of
-personal computing I hardly knew existed. Studying computer science at university
-only grew my appreciation for
-grew to appreciate more and more how linux-adjacent (or perhaps
-Windows averse) it was.
-
-While I'm far from an apple shill, all these years later I still enjoy prefer
-working on macOS. However, over that time my workflow
-preferences have evolved violently. If one thing has been consistent, its that I
-love tinkering and customizing.
-
-**ERA 1** - Hello world
-
-For several years I relied mostly on trackpad gestures to swipe between several
-full-screened app windows as a basic window management system. It was simple and
-it worked. At some point I learned of the `Opt+Arrow` keyboard shortcuts and
-began favoring them over the trackpad.
-
-Manually tweaking (and breaking) configurations with the safety off, installing all kinds of custom apps and tools from the internet. Absolute chaos.
-
-Mosty python and java development. Safari / Firefox. Native terminal.
-
-Eclipse/Jet Brains IDEs/ATOM. Spotify. MS Office.
-
-Odd balls: Tether? Flux. Geek Tool
-
-**ERA 2** - Trying things out
-
-Learned about Homebrew. Hyper Term. Rectangle/Magnet / Alfred / Bartender / Rocket Emoji picker / VS Code / AltTab. Amphetamine. AppCleaner
-Dvorak?
-
-Google Docs/Sheets.
-Mostly python development. Vivaldi browser. Bear. Cheatsheet. iStatMenus
-
-
-**ERA 3** - Dotfiles repo, Neovim, Catppuccin!
-
-Dotfile era with dotbot. Raycast, zshrc, basic git configs, etc. Raycast for app launching and app switching (no real window management).
-
-Wezterm, a million neovim plugins. Arc browser (RIP)
-
-Re-write in Rust (TM). Cleanshot X. Numi. Glance/Peek.
-
-
-**ERA 4** - Over-engineering
-
-Raycast + Aerospace + Sketchybar + aliae + ghostty
-
-Brief forray into that tuna launcher. Golang and bash. Duckduckgo browser.
-
-TUIs galore. Vim motions everywhere?
-
-Tidal.
-
-**ERA 5** - Back to the Basics
-
-Good ole (improved) spotlight, `CMD+Tab`, native stage manager, and native tiling shortcuts when needed (since macOS Sequoia). Native menubar.
-file over app, minimalism
-Obsidian rennasiaance
-Simple neovim config with a handful of QoL plugins
-Catppuccin but on BLACK.
-
 
 ## 💡 Inspiration
 
