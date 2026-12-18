@@ -64,7 +64,7 @@ My preferred fixtures at a glance:
 | Shell                   | ![fish](https://img.shields.io/badge/fish-_?color=%2334C534) ![starship](https://img.shields.io/badge/Starship-_?logo=starship&color=%23DD0B78)                                                                                                                                                                                                                    |
 | Editor                  | ![neovim](https://img.shields.io/badge/Neovim-_?logo=neovim&logoColor=white&color=%2357A143)                                                                                                                                                                                                                                                                                                                                                           |
 | Version Control System  | ![git](https://img.shields.io/badge/git-_?logo=git&color=%23f1f0e9) ![lazygit](https://img.shields.io/badge/Lazygit-_?color=%23303030)                                                                                                                                                                                                                                                                                                                 |
-| Typeface                | [Space Mono](https://fonts.google.com/specimen/Space+Mono)                                                                                                                                                                                                                                                                                                                                                                                             |
+| Typeface                | Roboto Mono                                                                                                                                                                                                                                                                                                                                                                                            |
 | Colorscheme             | ![catppuccin-mocha](https://img.shields.io/badge/Catppuccin-Mocha-_?logoColor=%23cba6f7&labelColor=%23b4befe&color=%231e1e2e)                                                                                                                                                                                                                                                                                                                          |
 | Programming Languages   | ![golang](https://img.shields.io/badge/Go-_?logo=go&logoColor=white&color=%2300ADD8)  |
 
@@ -138,6 +138,76 @@ tools are provided. See [bin](../bin/README.md) for more details.
 ---
 
 <a id="inspiration"></a>
+
+## 📚 Learnings
+
+Some quick backstory...
+
+I got my first personal laptop in 2013: a beefy mid-2012 13-inch MacBook Pro
+that carried me through college and beyond. To that point the only computers I
+had ever used were the Windows XP/Vista/7 desktops available to me at home and
+at school. When I finally got the MacBook, OSX opened my eyes to a world of
+personal computing I hardly knew existed. Studying computer science at university
+only grew my appreciation for
+grew to appreciate more and more how linux-adjacent (or perhaps
+Windows averse) it was.
+
+While I'm far from an apple shill, all these years later I still enjoy prefer
+working on macOS. However, over that time my workflow
+preferences have evolved violently. If one thing has been consistent, its that I
+love tinkering and customizing.
+
+**ERA 1** - Hello world
+
+For several years I relied mostly on trackpad gestures to swipe between several
+full-screened app windows as a basic window management system. It was simple and
+it worked. At some point I learned of the `Opt+Arrow` keyboard shortcuts and
+began favoring them over the trackpad.
+
+Manually tweaking (and breaking) configurations with the safety off, installing all kinds of custom apps and tools from the internet. Absolute chaos.
+
+Mosty python and java development. Safari / Firefox. Native terminal.
+
+Eclipse/Jet Brains IDEs/ATOM. Spotify. MS Office.
+
+Odd balls: Tether? Flux. Geek Tool
+
+**ERA 2** - Trying things out
+
+Learned about Homebrew. Hyper Term. Rectangle/Magnet / Alfred / Bartender / Rocket Emoji picker / VS Code / AltTab. Amphetamine. AppCleaner
+Dvorak?
+
+Google Docs/Sheets.
+Mostly python development. Vivaldi browser. Bear. Cheatsheet. iStatMenus
+
+
+**ERA 3** - Dotfiles repo, Neovim, Catppuccin!
+
+Dotfile era with dotbot. Raycast, zshrc, basic git configs, etc. Raycast for app launching and app switching (no real window management).
+
+Wezterm, a million neovim plugins. Arc browser (RIP)
+
+Re-write in Rust (TM). Cleanshot X. Numi. Glance/Peek.
+
+
+**ERA 4** - Over-engineering
+
+Raycast + Aerospace + Sketchybar + aliae + ghostty
+
+Brief forray into that tuna launcher. Golang and bash. Duckduckgo browser.
+
+TUIs galore. Vim motions everywhere?
+
+Tidal.
+
+**ERA 5** - Back to the Basics
+
+Good ole (improved) spotlight, `CMD+Tab`, native stage manager, and native tiling shortcuts when needed (since macOS Sequoia). Native menubar.
+file over app, minimalism
+Obsidian rennasiaance
+Simple neovim config with a handful of QoL plugins
+Catppuccin but on BLACK.
+
 
 ## 💡 Inspiration
 

@@ -59,15 +59,8 @@ brew "id3v2"                    # mp3 tag editor
 
 # fonts ------------------------------------------------------ #
 
-# cask "font-anonymous-pro"
-# cask "font-cascadia-code"
-# cask "font-commit-mono"
-# cask "font-fantasque-sans-mono"
-# cask "font-fira-code"
-# cask "font-maple-mono"
-# cask "font-roboto-mono"
-cask "font-space-mono"
-# cask "font-victor-mono"
+cask "font-roboto-mono"
+# cask "font-space-mono"
 
 # games ------------------------------------------------------ #
 
