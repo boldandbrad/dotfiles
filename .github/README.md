@@ -1,20 +1,17 @@
-# 🏠 boldandbrad's humble dotfiles
+# boldandbrad's humble dotfiles
 
 ![screenshot](./assets/desktop_2026-12-16.png)
 
 ---
 
-## 🗝️ Welcome `$HOME`
+## Welcome `$HOME`
 
-[🏗️ Foundation](#foundation) | [📐 Layout](#layout) | [🛋️ Furniture](#furniture)
-| [📦 Unpack](#unpack) | [🛠️ Maintain](#maintain) |
-[💡 Inspiration](#inspiration)
+[Foundation](#foundation) | [Layout](#layout) | [Furniture](#furniture)
+| [Unpack](#unpack) | [Maintain](#maintain) | [Inspiration](#inspiration)
 
 ---
 
-<a id="foundation"></a>
-
-## 🏗️ Foundation
+## Foundation
 
 This repository contains the blueprint for my digital home. These dotfiles allow
 me to easily move into and maintain new workstations by automatically furnishing
@@ -32,63 +29,55 @@ because my setup is both custom and highly
 
 ---
 
-<a id="layout"></a>
-
-## 📐 Layout
+## Layout
 
 To keep things tidy, the floor plan is made up of three rooms:
 
-- 💾 [backup](../backup/README.md) - Static assets and configs that require
-  manual setup
-- 🗄️ [bin](../bin/README.md) - Small, custom executables to be appended to
-  `PATH`
-- 🎨 [config](../config/README.md) - Configs to be symlinked into place
+- [backup](../backup/README.md) - Static assets requiring manual setup
+- [bin](../bin/README.md) - Small, custom executables to be appended to `PATH`
+- [config](../config/README.md) - Configs to be symlinked into place
 
 ---
 
-<a id="furniture"></a>
+## Furniture
 
-## 🛋️ Furniture
-
-My preferred fixtures at a glance:
-
-| Operating System        | ![macOS](https://img.shields.io/badge/macOS-_?logo=apple&logoColor=white&color=%23000000)                                                                                                                                                                                                                                                                                                                                                              |
-| :---------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Package Manager         | ![homebrew](https://img.shields.io/badge/Homebrew-_?logo=homebrew&logoColor=black&color=%23FBB040)                                                                                                                                                                                                                                                                                                                                                     |
-| Dotfile Manager         | ![slinky](https://img.shields.io/badge/🌀_slinky-_?color=grey)                                                                                                                                                                                                                                                                                                                                                                                         |
-| Web Browser             | ![duckduckgo](https://img.shields.io/badge/DuckDuckGo-_?logoColor=white&logo=duckduckgo&color=%23DE5833)                                                                                                                                                                                                                                                                                                                                               |
-| Password Manager        | ![bitwarden](https://img.shields.io/badge/Bitwarden-_?logo=bitwarden&color=%23175DDC)                                                                                                                                                                                                                                                                                                                                                                  |
-| Music Player            | ![tidal](https://img.shields.io/badge/Tidal-_?logo=tidal&color=%23000000) ![cliamp](https://img.shields.io/badge/cliamp-_?color=%233bf6a1)                                                                                                                                                                                                                                                                                                             |
-| Note Manager            | ![obsidian](https://img.shields.io/badge/Obsidian-_?logo=obsidian&color=%237C3AED)                                                                                                                                                                                                                                                                                                                                                                     |
-| Terminal Emulator & Mux | ![ghostty](https://img.shields.io/badge/Ghostty-_?logo=ghostty&color=%233551f3)                                                                                                                                                                                                                                                                                                                                                                        |
-| Shell                   | ![fish](https://img.shields.io/badge/fish-_?color=%2334C534) ![starship](https://img.shields.io/badge/Starship-_?logo=starship&color=%23DD0B78)                                                                                                                                                                                                                    |
-| Editor                  | ![neovim](https://img.shields.io/badge/Neovim-_?logo=neovim&logoColor=white&color=%2357A143)                                                                                                                                                                                                                                                                                                                                                           |
-| Version Control System  | ![git](https://img.shields.io/badge/git-_?logo=git&color=%23f1f0e9) ![lazygit](https://img.shields.io/badge/Lazygit-_?color=%23303030)                                                                                                                                                                                                                                                                                                                 |
-| Typeface                | Roboto Mono                                                                                                                                                                                                                                                                                                                                                                                            |
-| Colorscheme             | ![catppuccin-mocha](https://img.shields.io/badge/Catppuccin-Mocha-_?logoColor=%23cba6f7&labelColor=%23b4befe&color=%231e1e2e)                                                                                                                                                                                                                                                                                                                          |
-| Programming Languages   | ![golang](https://img.shields.io/badge/Go-_?logo=go&logoColor=white&color=%2300ADD8)  |
-
-For the complete list of packages and apps that get installed, see the
+My preferred fixtures. For the complete list see my
 [Brewfile](../backup/mac/Brewfile).
 
+| Function                | Preferred Solution                                  | Rationale                     |
+| :---------------------- | :-------------------------------------------------- | :---------------------------- |
+| Operating System        | macOS                                               | The hardware                  |
+| Package Manager         | Homebrew                                            | macOS lacks one               |
+| Window Manager          | Stage Manager paired with native tiling shortcuts   | Does the 80% that matters     |
+| Dotfile Manager         | slinky                                              | Simple and I built it         |
+| Web Browser             | Duckduckgo                                          | I like the search engine      |
+| Password Manager        | Bitwarden                                           | I don't trust the other ones  |
+| Music Player            | cliamp, with Tidal as backup                        | Trying to own my music again  |
+| Note Manager            | Obsidian                                            | It runs my life               |
+| Terminal Emulator & Mux | Ghostty                                             | Simple and elegant            |
+| Shell                   | fish                                                | Friendly and interactive      |
+| Shell Prompt Engine     | Starship                                            | Consistency across shells     |
+| Editor                  | Neovim                                              | Can't be bothered to emacs    |
+| Version Control System  | Git via lazygit                                     | De-facto standards            |
+| Typeface                | Roboto Mono                                         | Timeless                      |
+| Colorscheme             | Catppuccin Mocha on black                           | I like pastel colors          |
+| Programming Languages   | Golang and Bun                                      | I don't like rust or node     |
+
 ---
 
-<a id="unpack"></a>
-
-## 📦 Unpack
+## Unpack
 
 Unpacking is the hardest part of any move. Luckily, these dotfiles come with a
-builtin moving crew! The [`unpack.sh`](../unpack.sh) script explains what it
-will do, prompts for confirmation before each step, and can be safely re-run to
+builtin moving crew! The [`unpack.sh`](../unpack.sh) script explains itself,
+prompts for confirmation before each step, and can be safely re-run to
 tidy the house before having company.
 
 In brief, unpacking...
 
-- ✅ Verifies system compatibility
-- 🔄 Checks for system updates
-- ⬇️ Installs (or updates) packages and apps
-- 🔗 Symlinks configs
-- ⚙️ Applies system settings
+- Verifies system compatibility
+- Installs (or updates) packages and apps
+- Symlinks configs
+- Applies system settings
 
 > [!WARNING]
 > Before unpacking, review the repo [layout](#layout) and backup any
@@ -122,9 +111,7 @@ Make neovim (launched in Ghostty) the default application for text files (option
 
 ---
 
-<a id="maintain"></a>
-
-## 🛠️ Maintain
+## Maintain
 
 To make system maintenance simpler after unpacking, a handful of convenient cli
 tools are provided. See [bin](../bin/README.md) for more details.
@@ -137,16 +124,14 @@ tools are provided. See [bin](../bin/README.md) for more details.
 
 ---
 
-<a id="inspiration"></a>
-
-## 💡 Inspiration
+## Inspiration
 
 There are plenty of great dotfile repos and machine setup resources out there.
 In particular, I took inspiration from these gems:
 
-- [Dotfiles Community 🔗](https://dotfiles.github.io/) - a great collection of
+- [Dotfiles Community](https://dotfiles.github.io/) - a great collection of
   dotfile resources
-- [dotfile repos 🔗](https://github.com/stars/boldandbrad/lists/dotfiles) - my
+- [dotfile repos](https://github.com/stars/boldandbrad/lists/dotfiles) - my
   favorite github dotfile repositories
 
 ### Wallpaper Credits
@@ -161,9 +146,7 @@ following sources:
 
 ---
 
-<a id="license"></a>
-
-## ⚖️ License
+## License
 
 Copyright (c) 2021-present Bradley Wojcik. Released under the MIT License. See
 [LICENSE](../LICENSE) for details.
