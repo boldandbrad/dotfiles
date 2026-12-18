@@ -4,9 +4,9 @@
 
 # terminal apps and packages --------------------------------- #
 
-# brew "bitwarden-cli"                  # password manager
 brew "bjarneo/cliamp/cliamp"          # music player/streamer
-brew "cookcli"                        # recipe manager
+# brew "cookcli"                        # recipe manager
+brew "coreutils"                      # gnu coreutils
 brew "eza"                            # ls replacement
 brew "fd"                             # find alternative
 brew "fish"                           # a fun shell
@@ -28,13 +28,11 @@ brew "zoxide"                         # cd replacement
 cask "bitwarden"                      # password manager
 # cask "bricklink-studio"               # lego moc designer
 # cask "discord"                        # digital community client
+# cask "etcher"                         # bootable drive flasher
 cask "ghostty"                        # terminal emulator
 cask "obsidian"                       # note manager
-# cask "qobuz"                          # music streamer and shop
-# cask "qobuz-downloader"               # qobuz download manager
 cask "tailscale-app"                  # homelab network manager
 cask "tidal"                          # music streamer
-# cask "visigrid/tap/visigrid"          # local spreadsheet engine
 
 # software development tools --------------------------------- #
 
@@ -46,7 +44,7 @@ brew "lua-language-server"      # lua language server
 brew "marksman"                 # markdown lsp
 brew "resterm"                  # http client
 brew "shellcheck"               # shell script linter
-cask "temurin"                  # java development kit
+# cask "temurin"                  # java development kit
 brew "tree-sitter-cli"          # treesitter parser cli
 brew "typescript"               # typescript language
 
