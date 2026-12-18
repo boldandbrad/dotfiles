@@ -42,9 +42,8 @@ brew "go"                       # go compiler & toolchain
 brew "lua"                      # lua language
 brew "lua-language-server"      # lua language server
 brew "marksman"                 # markdown lsp
-brew "resterm"                  # http client
+# brew "resterm"                  # http client
 brew "shellcheck"               # shell script linter
-# cask "temurin"                  # java development kit
 brew "tree-sitter-cli"          # treesitter parser cli
 brew "typescript"               # typescript language
 
@@ -66,4 +65,3 @@ cask "minecraft"                # official minecraft launcher
 cask "retroarch-metal"          # game emulator frontend
 cask "steam"                    # game marketplace and launcher
 
-# new additions (via "brew bundle add") ---------------------- #
