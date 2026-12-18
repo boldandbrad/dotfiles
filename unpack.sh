@@ -65,10 +65,10 @@ function make_banner () {
 function intro () {
   make_banner "${GITHUB_USER}/dotfiles - Install" "${BLUE_B}" "${BLUE_B}"
   echo -e "${BLUE_B}This install script will do the following:${RESET}\n"\
-  "(1) Verify system compatibility and check for updates\n"\
+  "(1) Verify system compatibility\n"\
   "(2) Install packages and apps\n"\
   "(3) Symlink dotfiles into place\n"\
-  "(4) Apply system configurations\n"\
+  "(4) Apply system settings\n"\
   "${PURPLE_B}For more info, see GitHub: \033[4;35mhttps://github.com/${GITHUB_USER}/dotfiles${RESET}\n"
 
   if [[ $AUTO_YES != true ]] ; then
@@ -89,21 +89,6 @@ function check_system () {
   else
     echo -e "\n${RED_B}${OSTYPE} not supported. Terminating...${RESET}"
     exit 1
-  fi
-
-  if [ -z "${CI}" ]; then
-    if [[ $AUTO_YES != true ]] ; then
-      echo -en "\n${BLUE_B}Would you like to check for updates? (y/N):${RESET} "
-      read -t $PROMPT_TIMEOUT -n 1 -r ans_sysupdate && echo
-      if [[ ! $ans_sysupdate =~ ^[Yy]$ ]] ; then
-        echo -e "\nSkipping system updates."
-        return
-      fi
-    fi
-
-    $DOTFILES/bin/mac update
-  else
-    echo -e "\nSkipping system updates. Running in CI."
   fi
 }
 
