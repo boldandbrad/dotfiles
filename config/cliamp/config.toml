@@ -5,7 +5,7 @@
 
 theme = "catppuccin"
 
-initial_directory = "~/Documents/music/library"
+initial_directory = "~/Music/Library"
 
 provider = "local"
 
