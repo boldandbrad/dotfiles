@@ -6,42 +6,43 @@
 
 ## Welcome `$HOME`
 
-[Foundation](#foundation) | [Layout](#layout) | [Furniture](#furniture)
-| [Unpack](#unpack) | [Maintain](#maintain) | [Inspiration](#inspiration)
+[Foundation](#foundation) | [Layout](#layout) | [Furniture](#furniture) |
+[Unpack](#unpack) | [Maintain](#maintain) | [Inspiration](#inspiration)
 
 ---
 
 ## Foundation
 
-This repository contains the blueprint for my digital home. These dotfiles allow
-me to easily move into and maintain new workstations by automatically furnishing
-them with the appliances and tools I use every day.
+This repository is the blueprint for my digital home. It affords me the ability
+to easily reproduce my environment should I ever need to reset or replace my
+workstation.
 
-Rather than integrate and customize every new shiny tool that comes out, I
-prefer to keep my setup lean, practical, and rooted in principle.
+My goal is for everything contained here to be intentional. I have spent more
+than enough time over-engineering my digital world to recognize the benefits of
+a system with a simple mental model. These days, my primary focus is on
+adopting idiomatic ways of working with a handful of proven tools.
 
-A lot of what is here was [inspired](#inspiration) by others. Like many of them,
-I have made this repo public to serve as an open house for those on a similar
-journey. Feel free to take a look around and copy what you like. However,
-[I do not recommend forking](https://github.com/lissy93/dotfiles?tab=readme-ov-file#so-copy-paste-right)
-because my setup is both custom and highly
-[volatile](https://github.com/boldandbrad/dotfiles/commits/main/).
+Much of what's here was [inspired](#inspiration) by others. And like many of
+them, I have made this repo an open house for anyone on a similar journey. Feel
+free to take a look around and copy what you like. However,
+[I do not recommend forking](https://github.com/lissy93/dotfiles?tab=readme-ov-file#so-copy-paste-right).
 
 ---
 
 ## Layout
 
-To keep things tidy, the floor plan is made up of three rooms:
+To keep things tidy, the floor plan is divided into three rooms:
 
-- [backup](../backup/README.md) - Static assets requiring manual setup
-- [bin](../bin/README.md) - Small, custom executables to be appended to `PATH`
+- [backup](../backup/README.md) - Static assets used by scripts or requiring
+  manual setup
+- [bin](../bin/README.md) - Scripts to be appended to `$PATH`
 - [config](../config/README.md) - Configs to be symlinked into place
 
 ---
 
 ## Furniture
 
-My preferred fixtures. For the complete list see my
+Notable fixtures and appliances. For the complete list, see my
 [Brewfile](../backup/mac/Brewfile).
 
 | Function                | Preferred Solution                                  | Rationale                     |
@@ -67,20 +68,19 @@ My preferred fixtures. For the complete list see my
 
 ## Unpack
 
-Unpacking is the hardest part of any move. Luckily, these dotfiles come with a
-builtin moving crew! The [`unpack.sh`](../unpack.sh) script explains itself,
-prompts for confirmation before each step, and can be safely re-run to
-tidy the house before having company.
+Unpacking is the hardest part of any move. Luckily, these dotfiles ship with a
+moving crew! The [`unpack.sh`](../unpack.sh) script explains itself, prompts for
+confirmation before each step, and can be safely re-run to tidy the house before
+having company.
 
-In brief, unpacking...
+Unpacking...
 
 - Verifies system compatibility
 - Installs (or updates) packages and apps
 - Symlinks configs
 - Applies system settings
 
-> [!WARNING]
-> Before unpacking, review the repo [layout](#layout) and backup any
+> WARNING: Before unpacking, review the repo [layout](#layout) and backup any
 > pre-existing configs.
 
 Clone this repo and run [`unpack.sh`](../unpack.sh):
@@ -99,22 +99,24 @@ Change the default shell to fish (optional):
 3. Change the default user shell: `chsh -s $(which fish)`
 4. Restart terminal session
 
-Make neovim (launched in Ghostty) the default application for text files (optional):
+Make neovim (launched in Ghostty) the default application for text files
+(optional):
 
 1. Build and place NeovimLauncher application in /Applications: `bldnvim`
 2. Register NeovimLauncher as a default application: `chedit`
 3. Relaunch Finder: `killall Finder`
 
-> First launch will prompt to allow NeovimLauncher to control Ghostty. If you
-> deny or rebuild the app and don't get reprompted: `tccutil reset AppleEvents com.boldandbrad.NeovimLauncher`
+> NOTE: First launch will prompt to allow NeovimLauncher to control Ghostty. If
+> you deny or rebuild the app and don't get reprompted:
+> `tccutil reset AppleEvents com.boldandbrad.NeovimLauncher`
 > Uninstall: `chedit /System/Applications/TextEdit.app`
 
 ---
 
 ## Maintain
 
-To make system maintenance simpler after unpacking, a handful of convenient cli
-tools are provided. See [bin](../bin/README.md) for more details.
+To make system maintenance simpler after moving in, a handful of tools are
+provided for convenience. See [bin](../bin/README.md) for more details.
 
 | Command  | Description                               |
 | :------- | :---------------------------------------- |
@@ -126,8 +128,8 @@ tools are provided. See [bin](../bin/README.md) for more details.
 
 ## Inspiration
 
-There are plenty of great dotfile repos and machine setup resources out there.
-In particular, I took inspiration from these gems:
+There is no shortage of great dotfile examples and resources out there. These
+are the ones I found most useful:
 
 - [Dotfiles Community](https://dotfiles.github.io/) - a great collection of
   dotfile resources
