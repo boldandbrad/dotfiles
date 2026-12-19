@@ -1,8 +1,8 @@
 [user]
-	name = boldandbrad
-	email = bradleycwojcik@gmail.com
+  name = boldandbrad
+  email = bradleycwojcik@gmail.com
 [init]
-	defaultBranch = main
+  defaultBranch = main
 [branch]
   sort = -committerdate
 [tag]
@@ -10,60 +10,35 @@
 [column]
   ui = auto
 [core]
-	eol = lf
-	autocrlf = input
-	editor = nvim
-	excludesfile = ~/.config/git/gitignore
+  eol = lf
+  autocrlf = input
+  editor = nvim
+  excludesfile = ~/.config/git/gitignore
 [help]
   autocorrect = prompt
-[alias]
-	a = add
-	aa = add --all
-	br = checkout -b
-	cm = commit -m
-	ca = commit -a --amend --no-edit
-  co = checkout
-	sw = switch
-	st = status -s
-	ft = fetch
-	pl = pull
-	pr = pull --rebase
-	ps = push
-	df = diff
-	dt = difftool
-	mg = merge
-	mt = mergetool
-  rs = reset HEAD
-  lg = log --graph --oneline --decorate
-  cf = cat-file -p
 [fetch]
-	prune = true
+  prune = true
   pruneTags = true
   all = true
 [push]
   default = simple
-	autoSetupRemote = true
+  autoSetupRemote = true
 [pull]
-	rebase = true
+  rebase = true
 [rebase]
-	autoSquash = true
+  autoSquash = true
   autoStash = true
   updateRefs = true
 [rerere]
   enabled = true
   autoupdate = true
 [merge]
-	ff = only
-	conflictstyle = zdiff3
+  ff = only
+  conflictstyle = zdiff3
 [diff]
   algorithm = histogram
-	colorMoved = default
+  colorMoved = default
   mnemonicPrefix = true
   renames = true
 [difftool]
-	prompt = false
-[filter "lfs"]
-	smudge = git-lfs smudge -- %f
-	process = git-lfs filter-process
-	required = true
-	clean = git-lfs clean -- %f
+  prompt = false
