@@ -134,16 +134,6 @@ In particular, I took inspiration from these gems:
 - [dotfile repos](https://github.com/stars/boldandbrad/lists/dotfiles) - my
   favorite github dotfile repositories
 
-### Wallpaper Credits
-
-Many of the wallpaper assets found in this repo have been copied from the
-following sources:
-
-- [catppuccin-waves-4k.png](./wallpapers/catppuccin-waves-4k.png) - Credit
-  [zhichaoh/catppuccin-wallpapers](https://github.com/zhichaoh/catppuccin-wallpapers/blob/main/waves/cat-waves.png)
-- OS Wallpapers. Credit
-  [thismoon/catppuccin-wallpapers](https://github.com/thismoon/catppuccin-wallpapers/tree/main/os)
-
 ---
 
 ## License
