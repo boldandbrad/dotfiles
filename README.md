@@ -91,6 +91,8 @@ git clone https://github.com/boldandbrad/dotfiles.git ~/Dotfiles
 cd ~/Dotfiles && ./bin/unpack all
 ```
 
+> NOTE: Rebooting may be necessary for all changes to take effect.
+
 ### Manual steps
 
 Change the default shell to fish (optional):

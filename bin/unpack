@@ -162,7 +162,8 @@ if [[ "$OSTYPE" == "darwin"* ]]; then
       if test $# -gt 0; then
         _parse_opts "$*"
       fi
-      if [[ $- == *i* ]]; then
+      echo "$-"
+      if tty -s; then
         clear
       fi
       intro
@@ -203,4 +204,4 @@ fi
 
 echo
 echo -e "${GREEN_B}Unpacking complete!${RESET}"
-echo -e "${PURPLE_B}Restart for all changes to take effect:${RESET} sudo shutdown -r now"
+echo -e "${PURPLE_B}Reboot for all changes to take effect:${RESET} sudo shutdown -r now"
