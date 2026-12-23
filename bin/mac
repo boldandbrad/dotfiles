@@ -12,7 +12,6 @@ help() {
   echo "Commands:"
   echo "  set        Apply system settings"
   echo "  info       Show system information"
-  echo "  update     Check for and install system updates"
   exit
 }
 
@@ -69,24 +68,6 @@ sys_settings() {
   exit
 }
 
-sys_update() {
-  echo "Checking for available macOS software updates..."
-  if softwareupdate -l 2>&1 | grep -q $Q "No new software available."; then
-    echo "No new software available."
-  else
-    echo "Software updates available:"
-    softwareupdate -l | tail -n +4
-
-    echo -en "\nWould you like to install the available updates? (y/N): "
-    read -t $PROMPT_TIMEOUT -n 1 -r ans_update && echo
-    if [[ ! $ans_update =~ ^[Yy]$ ]] ; then
-      echo -e "\nSkipping system updates."
-      exit
-    fi
-    sudo softwareupdate --install --all --restart
-  fi
-  exit
-}
 
 if [[ "$OSTYPE" == "darwin"* ]]; then
   while test $# -gt 0; do
@@ -110,9 +91,6 @@ if [[ "$OSTYPE" == "darwin"* ]]; then
         ;;
       "setup")
         sys_settings
-        ;;
-      "update")
-        sys_update
         ;;
       *)
         help

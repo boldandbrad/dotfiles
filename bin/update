@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+
+PROMPT_TIMEOUT=15
+
+if [[ "$OSTYPE" == "darwin"* ]]; then
+  echo "Checking for available macOS software updates..."
+  if softwareupdate -l 2>&1 | grep -q $Q "No new software available."; then
+    echo "No new software available."
+  else
+    echo
+    softwareupdate -l | tail -n +4
+
+    echo -en "\nWould you like to install the available updates? (y/N): "
+    read -t $PROMPT_TIMEOUT -n 1 -r ans_update && echo
+    if [[ ! $ans_update =~ ^[Yy]$ ]] ; then
+      echo -e "\nSkipping system updates."
+      exit
+    fi
+    sudo softwareupdate --install --all --restart
+  fi
+else
+  echo "Unsupported system: $OSTYPE"
+fi
