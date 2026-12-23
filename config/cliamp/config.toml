@@ -5,11 +5,16 @@
 
 theme = "catppuccin"
 
-initial_directory = "~/Music/Library"
-
 provider = "local"
+initial_directory = "~/Music/Library"
 
 eq_preset = "Custom"
 eq = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
 visualizer = "ClassicPeak"
+
+hide_settings_pane = false
+repeat = "Off"
+
+[plugins.tidal]
+quality = "lossless"

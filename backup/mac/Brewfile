@@ -32,7 +32,6 @@ cask "bitwarden"                      # password manager
 cask "ghostty"                        # terminal emulator
 cask "obsidian"                       # note manager
 cask "tailscale-app"                  # homelab network manager
-cask "tidal"                          # music streamer
 
 # software development tools --------------------------------- #
 

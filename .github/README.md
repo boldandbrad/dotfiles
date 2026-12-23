@@ -53,7 +53,7 @@ Notable fixtures and appliances. For the complete list, see my
 | Dotfile Manager         | slinky                                              | Simple and I built it         |
 | Web Browser             | Duckduckgo                                          | I like the search engine      |
 | Password Manager        | Bitwarden                                           | I don't trust the other ones  |
-| Music Player            | cliamp, with Tidal as backup                        | Trying to own my music again  |
+| Music Player            | cliamp, with Tidal plugin as backup                 | Trying to own my music again  |
 | Note Manager            | Obsidian                                            | It runs my life               |
 | Terminal Emulator & Mux | Ghostty                                             | Simple and elegant            |
 | Shell                   | fish                                                | Friendly and interactive      |
