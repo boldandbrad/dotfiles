@@ -11,46 +11,8 @@ help() {
   echo ""
   echo "Commands:"
   echo "  set        Apply system settings"
-  echo "  brew       Install homebrew"
   echo "  info       Show system information"
   echo "  update     Check for and install system updates"
-  exit
-}
-
-brew_help() {
-  echo "mac-brew - Install and manage packages and applications"
-  echo ""
-  echo "Usage: mac brew [command]"
-  echo ""
-  echo "Commands:"
-  echo "  install  Install packages and applications"
-  exit
-}
-
-brew_install() {
-  # install homebrew if not already installed
-  echo -e "Checking for Homebrew..."
-  if ! type brew &>/dev/null; then
-    echo "Installing Homebrew..."
-    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" || exit 1
-
-    export PATH=/opt/homebrew/bin:$PATH
-
-    # configure homebrew
-    brew developer off
-    brew analytics off
-
-    echo -e "${GREEN_B}Homebrew is now installed.${RESET}"
-  else
-    echo -e "${GREEN_B}Homebrew is installed.${RESET}"
-  fi
-
-  # install apps and packages from Brewfile
-  echo
-  if ! brew bundle check; then
-    echo "Installing macOS apps and packages from Brewfile..."
-    brew bundle
-  fi
   exit
 }
 
@@ -129,17 +91,6 @@ sys_update() {
 if [[ "$OSTYPE" == "darwin"* ]]; then
   while test $# -gt 0; do
     case "$1" in
-      "brew")
-        case "$2" in
-          "install")
-            brew_install
-            ;;
-          *)
-            brew_help
-            ;;
-        esac
-        shift
-        ;;
       "info")
         case "$2" in
           "hardware")

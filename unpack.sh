@@ -94,7 +94,7 @@ function check_system () {
 
 function install_packages () {
   if [[ $AUTO_YES != true ]] ; then
-    echo -en "\n${BLUE_B}Would you like to install/update packages and apps? (y/N):${RESET} "
+    echo -en "\n${BLUE_B}Would you like to install/update dependencies listed in Brewfile? (y/N):${RESET} "
     read -t $PROMPT_TIMEOUT -n 1 -r ans_syspackages && echo
     if [[ ! $ans_syspackages =~ ^[Yy]$ ]] ; then
       echo -e "\nSkipping package installs."
@@ -102,7 +102,24 @@ function install_packages () {
     fi
   fi
 
-  $DOTFILES/bin/mac brew install
+  # install homebrew if not already installed
+  if ! type brew &>/dev/null; then
+    echo "Installing Homebrew..."
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" || exit 1
+
+    # configure homebrew
+    brew developer off
+    brew analytics off
+
+    echo -e "${GREEN_B}Homebrew is now installed.${RESET}"
+  fi
+
+  # install apps and packages from Brewfile
+  echo
+  if ! brew bundle check -q; then
+    echo "Installing macOS apps and packages from Brewfile..."
+    brew bundle
+  fi
 }
 
 function link_dotfiles () {
