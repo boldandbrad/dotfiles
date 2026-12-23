@@ -11,7 +11,7 @@ help() {
   echo ""
   echo "Commands:"
   echo "  set        Apply system settings"
-  echo "  brew       Install and manage packages and applications"
+  echo "  brew       Install homebrew"
   echo "  info       Show system information"
   echo "  update     Check for and install system updates"
   exit
@@ -23,26 +23,7 @@ brew_help() {
   echo "Usage: mac brew [command]"
   echo ""
   echo "Commands:"
-  echo "  apps     List installed apps"
-  echo "  deps     List installed package dependencies"
   echo "  install  Install packages and applications"
-  echo "  pkgs     List installed packages"
-  echo "  prune    Uninstall packages and applications not listed in the Brewfile"
-  exit
-}
-
-brew_list_apps() {
-  brew list --cask
-  exit
-}
-
-brew_list_deps() {
-  brew deps --formula --for-each $(brew leaves)
-  exit
-}
-
-brew_list_pkgs() {
-  brew leaves | column
   exit
 }
 
@@ -70,12 +51,6 @@ brew_install() {
     echo "Installing macOS apps and packages from Brewfile..."
     brew bundle
   fi
-  exit
-}
-
-brew_prune() {
-  echo "Removing deps not listed in Brewfile..."
-  brew bundle cleanup
   exit
 }
 
@@ -156,20 +131,8 @@ if [[ "$OSTYPE" == "darwin"* ]]; then
     case "$1" in
       "brew")
         case "$2" in
-          "apps")
-            brew_list_apps
-            ;;
-          "deps")
-            brew_list_deps
-            ;;
           "install")
             brew_install
-            ;;
-          "pkgs")
-            brew_list_pkgs
-            ;;
-          "prune")
-            brew_prune
             ;;
           *)
             brew_help
