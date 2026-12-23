@@ -77,7 +77,7 @@ having company.
 Unpacking...
 
 - Verifies system compatibility
-- Installs (or updates) packages and apps
+- Installs (or updates) dependencies
 - Symlinks configs
 - Applies system settings
 
@@ -88,7 +88,7 @@ Clone this repo and run [`unpack`](./bin/unpack):
 
 ```sh
 git clone https://github.com/boldandbrad/dotfiles.git ~/Dotfiles
-cd ~/Dotfiles && ./bin/unpack
+cd ~/Dotfiles && ./bin/unpack all
 ```
 
 ### Manual steps
