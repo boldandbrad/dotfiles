@@ -92,7 +92,7 @@ function check_system () {
   fi
 }
 
-function install_packages () {
+function install_dependencies () {
   if [[ $AUTO_YES != true ]] ; then
     echo -en "\n${BLUE_B}Would you like to install/update dependencies listed in Brewfile? (y/N):${RESET} "
     read -t $PROMPT_TIMEOUT -n 1 -r ans_syspackages && echo
@@ -114,7 +114,7 @@ function install_packages () {
     echo -e "${GREEN_B}Homebrew is now installed.${RESET}"
   fi
 
-  # install apps and packages from Brewfile
+  # install dependencies from Brewfile
   echo
   if ! brew bundle check -q; then
     echo "Installing macOS apps and packages from Brewfile..."
@@ -122,18 +122,23 @@ function install_packages () {
   fi
 }
 
-function link_dotfiles () {
+function symlink_dotfiles () {
   if [[ $AUTO_YES != true ]] ; then
-    echo -en "\n${BLUE_B}Would you like to install dotfiles? (y/N):${RESET} "
+    echo -en "\n${BLUE_B}Would you like to symlink dotfiles listed in slinky.psv? (y/N):${RESET} "
     read -t $PROMPT_TIMEOUT -n 1 -r ans_symlinks && echo
     if [[ ! $ans_symlinks =~ ^[Yy]$ ]] ; then
-      echo -e "\nSkipping dotfile symlinks."
+      echo -e "\nSkipping dotfile symlinking."
       return
     fi
   fi
 
-  echo -e "\nInstalling dotfiles..."
-  slinky install
+  # symlink dotfiles from latest slinky.psv
+  if type slinky &>/dev/null; then
+    echo -e "\nInstalling dotfiles..."
+    slinky install
+  else
+    echo -e "\nSkipping dotfile symlinking: slinky not installed."
+  fi
 }
 
 function config_system () {
@@ -155,8 +160,8 @@ set -e
 
 intro
 check_system
-install_packages
-link_dotfiles
+install_dependencies
+symlink_dotfiles
 config_system
 
 # TODO: detail necessary manual setup steps
