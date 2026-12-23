@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 
 # ------------------------------------------------------------ #
-# macos/config_system - set macOS system settings               #
+# config_system - set macOS system settings                    #
 # ------------------------------------------------------------ #
 
 # quit any active System Settings windows to avoid overriding settings

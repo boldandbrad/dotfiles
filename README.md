@@ -1,6 +1,6 @@
 # boldandbrad's humble dotfiles
 
-![screenshot](./assets/desktop_2026-12-18.png)
+![screenshot](./docs/assets/desktop_2026-12-18.png)
 
 ---
 
@@ -31,19 +31,20 @@ free to take a look around and copy what you like. However,
 
 ## Layout
 
-To keep things tidy, the floor plan is divided into three rooms:
+To keep things tidy, the floor plan is divided into four rooms:
 
-- [backup](../backup/README.md) - Static assets used by scripts or requiring
+- [backup](./backup/README.md) - Static assets used by scripts or requiring
   manual setup
-- [bin](../bin/README.md) - Scripts to be appended to `$PATH`
-- [config](../config/README.md) - Configs to be symlinked into place
+- [bin](./bin/README.md) - Scripts to be appended to `$PATH`
+- [config](./config/README.md) - Configs to be symlinked into place
+- [docs](./docs/README.md) - Supporting documentation and screenshots
 
 ---
 
 ## Furniture
 
 Notable fixtures and appliances. For the complete list, see my
-[Brewfile](../backup/mac/Brewfile).
+[Brewfile](./Brewfile).
 
 | Function                | Preferred Solution                                  | Rationale                     |
 | :---------------------- | :-------------------------------------------------- | :---------------------------- |
@@ -56,12 +57,12 @@ Notable fixtures and appliances. For the complete list, see my
 | Music Player            | cliamp, with Tidal plugin as backup                 | Trying to own my music again  |
 | Note Manager            | Obsidian                                            | It runs my life               |
 | Terminal Emulator & Mux | Ghostty                                             | Simple and elegant            |
-| Shell                   | fish                                                | Friendly and interactive      |
+| Shell                   | fish for interactive, bash for scripting            | Best of both worlds           |
 | Shell Prompt Engine     | Starship                                            | Consistency across shells     |
 | Editor                  | Neovim                                              | Can't be bothered to emacs    |
 | Version Control System  | Git via lazygit                                     | De-facto standards            |
 | Typeface                | Roboto Mono                                         | Timeless                      |
-| Colorscheme             | Catppuccin Mocha on black                           | I like pastel colors          |
+| Colorscheme             | Catppuccin Mocha on black                           | I like pastels, and my eyes   |
 | Programming Languages   | Golang and Bun                                      | I don't like rust or node     |
 
 ---
@@ -69,7 +70,7 @@ Notable fixtures and appliances. For the complete list, see my
 ## Unpack
 
 Unpacking is the hardest part of any move. Luckily, these dotfiles ship with a
-moving crew! The [`unpack.sh`](../unpack.sh) script explains itself, prompts for
+moving crew! The [`unpack.sh`](./unpack.sh) script explains itself, prompts for
 confirmation before each step, and can be safely re-run to tidy the house before
 having company.
 
@@ -83,7 +84,7 @@ Unpacking...
 > WARNING: Before unpacking, review the repo [layout](#layout) and backup any
 > pre-existing configs.
 
-Clone this repo and run [`unpack.sh`](../unpack.sh):
+Clone this repo and run [`unpack.sh`](./unpack.sh):
 
 ```sh
 git clone https://github.com/boldandbrad/dotfiles.git ~/Dotfiles
@@ -116,7 +117,7 @@ Make neovim (launched in Ghostty) the default application for text files
 ## Maintain
 
 To make system maintenance simpler after moving in, a handful of tools are
-provided for convenience. See [bin](../bin/README.md) for more details.
+provided for convenience. See [bin](./bin/README.md) for more details.
 
 | Command  | Description                               |
 | :------- | :---------------------------------------- |
@@ -141,4 +142,4 @@ are the ones I found most useful:
 ## License
 
 Copyright (c) 2021-present Bradley Wojcik. Released under the MIT License. See
-[LICENSE](../LICENSE) for details.
+[LICENSE](./LICENSE) for details.

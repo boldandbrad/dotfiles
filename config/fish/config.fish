@@ -18,7 +18,7 @@ set -gx XDG_STATE_HOME ~/.local/state
 set -gx GOPATH $XDG_DATA_HOME/go
 
 set -gx DOTFILES ~/Dotfiles
-set -gx HOMEBREW_BUNDLE_FILE $DOTFILES/backup/mac/Brewfile
+set -gx HOMEBREW_BUNDLE_FILE $DOTFILES/Brewfile
 set -gx FZF_DEFAULT_OPTS_FILE $DOTFILES/config/fzf/.fzfrc
 
 fish_add_path $DOTFILES/bin

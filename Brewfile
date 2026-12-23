@@ -27,7 +27,6 @@ brew "zoxide"                         # cd replacement
 
 cask "bitwarden"                      # password manager
 # cask "bricklink-studio"               # lego moc designer
-# cask "discord"                        # digital community client
 # cask "etcher"                         # bootable drive flasher
 cask "ghostty"                        # terminal emulator
 cask "obsidian"                       # note manager

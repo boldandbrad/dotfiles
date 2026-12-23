@@ -1,9 +1,5 @@
 # boldandbrad/dotfiles - backup
 
-This directory contains backups of configuration files that cannot be symlinked
-and/or require manual setup. Documentation covering manual steps can be found
-below.
+This directory contains backups of static assets that are used by scripts in
+[bin](../bin/README.md) or that require manual setup.
 
-## Manual Setup
-
-> Coming soon.

@@ -18,7 +18,7 @@ export DOTFILES=~/Dotfiles
 export GITHUB_USER="boldandbrad"
 
 if [[ "$OSTYPE" == "darwin"* ]]; then
-  export HOMEBREW_BUNDLE_FILE="$DOTFILES/backup/mac/Brewfile"
+  export HOMEBREW_BUNDLE_FILE="$DOTFILES/Brewfile"
   export PATH="/opt/homebrew/bin:$PATH"
 fi
 
@@ -130,7 +130,7 @@ function config_system () {
   fi
 
   $DOTFILES/bin/mac setup
-  $DOTFILES/backup/mac/config_system
+  $DOTFILES/bin/config_system
 }
 
 # terminate on first failure
