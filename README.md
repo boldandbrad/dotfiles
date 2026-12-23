@@ -123,8 +123,10 @@ provided for convenience. See [bin](./bin/README.md) for more details.
 
 | Command  | Description                               |
 | :------- | :---------------------------------------- |
-| `mac`    | Install dependencies and view system info |
 | `slinky` | Manage dotfile symlinks                   |
+| `this`   | View system info                          |
+| `unpack` | Install assets in this repo               |
+| `update` | Check for and install macOS updates       |
 | `tidyup` | Remove unwanted files and directories     |
 
 ---

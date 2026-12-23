@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+#
+# system details utility
+
+help() {
+  echo "this - Show system information"
+  echo ""
+  echo "Usage: this [command]"
+  echo ""
+  echo "Commands:"
+  echo "  hardware      Show mac hardware info"
+  echo "  software      Show mac software info"
+  echo "  serial        Show mac serial number"
+  exit
+}
+
+hardware() {
+  system_profiler SPHardwareDataType | tail -n +4
+  exit
+}
+
+software() {
+  system_profiler SPSoftwareDataType | tail -n +4
+  exit
+}
+
+serial() {
+  system_profiler SPHardwareDataType | grep "Serial Number (system)" | awk '{ print $4 }'
+  exit
+}
+
+if [[ "$OSTYPE" == "darwin"* ]]; then
+  while test $# -gt 0; do
+    case "$1" in
+      "hardware")
+        hardware
+        ;;
+      "software")
+        software
+        ;;
+      "serial")
+        serial
+        ;;
+      *)
+        info_help
+        ;;
+    esac
+  done
+  help
+else
+  echo "Unsupported system: $OSTYPE"
+fi
