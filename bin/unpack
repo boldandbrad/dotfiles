@@ -36,7 +36,6 @@ help() {
   echo ""
   echo "Options:"
   echo "  -y|--auto-yes   Skip all prompts and auto accept all changes"
-  exit
 }
 
 _make_banner() {
@@ -54,10 +53,9 @@ _make_banner() {
 intro() {
   _make_banner "${GITHUB_USER}/dotfiles - Unpack" "${BLUE_B}" "${BLUE_B}"
   echo -e "${BLUE_B}Unpacking will do the following:${RESET}\n"\
-  "(1) Verify system compatibility\n"\
-  "(2) Install dependencies\n"\
-  "(3) Symlink dotfiles into place\n"\
-  "(4) Apply system settings\n"
+  " 1. Install dependencies\n"\
+  " 2. Symlink dotfiles into place\n"\
+  " 3. Apply system settings\n"
 
   echo -e "${PURPLE_B}For more info, see GitHub: \033[4;35mhttps://github.com/${GITHUB_USER}/dotfiles${RESET}\n"
 
@@ -66,7 +64,11 @@ intro() {
     echo -en "${BLUE_B}Would you like to continue? (y/N):${RESET} "
     read -t $PROMPT_TIMEOUT -n 1 -r ans_start && echo
     if [[ ! $ans_start =~ ^[Yy]$ ]] ; then
-      echo -e "\nInstallation canceled. Terminating..."
+      if [[ $ans_start == "" ]]; then
+        echo -e "\nTimeout exceeded. Unpacking canceled. Terminating..."
+      else
+        echo -e "\nUnpacking canceled. Terminating..."
+      fi
       exit 0
     fi
   fi
@@ -75,9 +77,13 @@ intro() {
 install_dependencies() {
   if [[ $AUTO_YES != true ]] ; then
     echo -en "\n${BLUE_B}Would you like to install/update dependencies listed in Brewfile? (y/N):${RESET} "
-    read -t $PROMPT_TIMEOUT -n 1 -r ans_syspackages && echo
-    if [[ ! $ans_syspackages =~ ^[Yy]$ ]] ; then
-      echo -e "\nSkipping package installs."
+    read -t $PROMPT_TIMEOUT -n 1 -r ans_dependencies && echo
+    if [[ ! $ans_dependencies =~ ^[Yy]$ ]] ; then
+      if [[ $ans_dependencies == "" ]]; then
+        echo -e "\nTimeout exceeded. Skipping dependency installs."
+      else
+        echo -e "\nSkipping dependency installs."
+      fi
       return
     fi
   fi
@@ -106,7 +112,11 @@ symlink_dotfiles() {
     echo -en "\n${BLUE_B}Would you like to symlink dotfiles listed in slinky.psv? (y/N):${RESET} "
     read -t $PROMPT_TIMEOUT -n 1 -r ans_symlinks && echo
     if [[ ! $ans_symlinks =~ ^[Yy]$ ]] ; then
-      echo -e "\nSkipping dotfile symlinking."
+      if [[ $ans_symlinks == "" ]]; then
+        echo -e "\nTimeout exceeded. Skipping dotfile symlinking."
+      else
+        echo -e "\nSkipping dotfile symlinking."
+      fi
       return
     fi
   fi
@@ -124,9 +134,13 @@ symlink_dotfiles() {
 apply_system_settings() {
   if [[ $AUTO_YES != true ]] ; then
     echo -en "\n${BLUE_B}Would you like to perform system-specific configuration? (y/N):${RESET} "
-    read -t $PROMPT_TIMEOUT -n 1 -r ans_sysconfig && echo
-    if [[ ! $ans_sysconfig =~ ^[Yy]$ ]] ; then
-      echo -e "\nSkipping system-specific configuration."
+    read -t $PROMPT_TIMEOUT -n 1 -r ans_settings && echo
+    if [[ ! $ans_settings =~ ^[Yy]$ ]] ; then
+      if [[ $ans_settings == "" ]]; then
+        echo -e "\nTimeout exceeded. Skipping system settings."
+      else
+        echo -e "\nSkipping system settings."
+      fi
       return
     fi
   fi
