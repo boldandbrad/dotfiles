@@ -70,7 +70,7 @@ Notable fixtures and appliances. For the complete list, see my
 ## Unpack
 
 Unpacking is the hardest part of any move. Luckily, these dotfiles ship with a
-moving crew! The [`unpack.sh`](./unpack.sh) script explains itself, prompts for
+moving crew! The [`unpack`](./bin/unpack) script explains itself, prompts for
 confirmation before each step, and can be safely re-run to tidy the house before
 having company.
 
@@ -84,11 +84,11 @@ Unpacking...
 > WARNING: Before unpacking, review the repo [layout](#layout) and backup any
 > pre-existing configs.
 
-Clone this repo and run [`unpack.sh`](./unpack.sh):
+Clone this repo and run [`unpack`](./bin/unpack):
 
 ```sh
 git clone https://github.com/boldandbrad/dotfiles.git ~/Dotfiles
-cd ~/Dotfiles && ./unpack.sh
+cd ~/Dotfiles && ./bin/unpack
 ```
 
 ### Manual steps

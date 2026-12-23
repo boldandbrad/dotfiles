@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # ------------------------------------------------------------ #
-# unpack.sh - all-in-one mac setup script                      #
+# unpack - all-in-one mac setup script                         #
 # ------------------------------------------------------------ #
 # Check compatibility, then prompt to install dependencies,    #
 # symlink dotfiles, and configure system.                      #
@@ -36,7 +36,7 @@ if [[ ! $PARAMS == *"--no-clear"* ]] && [[ ! $PARAMS == *"--help"* ]] ; then
 fi
 
 if [[ $PARAMS == *"--help"* ]] ; then
-  echo -e "usage: ./unpack.sh [--help] [--auto-yes] [--no-clear]\n\n"\
+  echo -e "usage: unpack [--help] [--auto-yes] [--no-clear]\n\n"\
   "Prompt the user to check system compatibility, install dependencies, symlink dotfiles, and apply system settings.\n\n"\
   "OPTIONS:\n"\
   "\t--auto-yes\tSkip all prompts, and auto accept all changes\n"\
