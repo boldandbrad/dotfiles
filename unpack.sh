@@ -3,7 +3,7 @@
 # ------------------------------------------------------------ #
 # unpack.sh - all-in-one mac setup script                      #
 # ------------------------------------------------------------ #
-# Check compatibility, then prompt to install packages,        #
+# Check compatibility, then prompt to install dependencies,    #
 # symlink dotfiles, and configure system.                      #
 #                                                              #
 # OPTIONS:                                                     #
@@ -37,7 +37,7 @@ fi
 
 if [[ $PARAMS == *"--help"* ]] ; then
   echo -e "usage: ./unpack.sh [--help] [--auto-yes] [--no-clear]\n\n"\
-  "Prompt the user to check system compatibility, install packages and apps, symlink dotfiles, and configure system.\n\n"\
+  "Prompt the user to check system compatibility, install dependencies, symlink dotfiles, and apply system settings.\n\n"\
   "OPTIONS:\n"\
   "\t--auto-yes\tSkip all prompts, and auto accept all changes\n"\
   "\t--no-clear\tDon't clear the screen before running\n"\
@@ -66,7 +66,7 @@ function intro () {
   make_banner "${GITHUB_USER}/dotfiles - Install" "${BLUE_B}" "${BLUE_B}"
   echo -e "${BLUE_B}This install script will do the following:${RESET}\n"\
   "(1) Verify system compatibility\n"\
-  "(2) Install packages and apps\n"\
+  "(2) Install dependencies\n"\
   "(3) Symlink dotfiles into place\n"\
   "(4) Apply system settings\n"\
   "${PURPLE_B}For more info, see GitHub: \033[4;35mhttps://github.com/${GITHUB_USER}/dotfiles${RESET}\n"
