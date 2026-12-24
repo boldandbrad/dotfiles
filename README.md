@@ -29,15 +29,40 @@ free to take a look around and copy what you like. However,
 
 ---
 
+## Architecture
+
+### Symlink Configs
+
+[Symlinking dotfiles is imperfect](https://dotfiles.pro/blog/role-vs-symlink),
+but for a relatively small number of configuration files that are primarily
+updated by the user rather than the tool, they can work well enough. Besides,
+I'd argue a tool should only update its config at the user's request or when
+migrating to a new version - changes the user would likely want to commit
+anyway. State should be maintained elsewhere.
+
+In my case the tradeoffs of symlinks are worth it because I rarely work outside
+of macOS, and [I built a simple tool](https://github.com/boldandbrad/slinky)
+that takes the pain out of managing broken or dangling links.
+
+### Enforce Base Directories
+
+While macOS does not natively follow or enforce the
+[XDG Base Directory Specification](https://specifications.freedesktop.org/basedir/latest/index.html),
+*most* modern *nix tools do.
+
+To keep `$HOME` free of clutter, XDG environment variables are set during shell
+startup and most configs are symlinked into `$XDG_CONFIG_HOME`.
+
+---
+
 ## Layout
 
 To keep things tidy, the floor plan is divided into four rooms:
 
-- [backup](./backup/README.md) - Static assets used by scripts or requiring
-  manual setup
-- [bin](./bin/README.md) - Scripts to be appended to `$PATH`
-- [config](./config/README.md) - Configs to be symlinked into place
-- [docs](./docs/README.md) - Supporting documentation and screenshots
+- `backup`: Static assets used by scripts or requiring manual setup
+- `bin`: Scripts to be appended to `$PATH` during shell startup
+- `config`: Configs to be symlinked into place by slinky
+- `docs`: Supporting documentation and screenshots
 
 ---
 
@@ -76,10 +101,9 @@ having company.
 
 Unpacking...
 
-- Verifies system compatibility
-- Installs (or updates) dependencies
-- Symlinks configs
-- Applies system settings
+1. Installs (or updates) dependencies listed in [Brewfile](./Brewfile)
+2. Symlinks configs tracked by [slinky](./slinky.psv)
+3. Applies system settings
 
 > WARNING: Before unpacking, review the repo [layout](#layout) and backup any
 > pre-existing configs.
@@ -121,13 +145,12 @@ Make neovim (launched in Ghostty) the default application for text files
 To make system maintenance simpler after moving in, a handful of tools are
 provided for convenience. See [bin](./bin/README.md) for more details.
 
-| Command  | Description                               |
-| :------- | :---------------------------------------- |
-| `slinky` | Manage dotfile symlinks                   |
-| `this`   | View system info                          |
-| `unpack` | Install assets in this repo               |
-| `update` | Check for and install macOS updates       |
-| `tidyup` | Remove unwanted files and directories     |
+| Command   | Description                               |
+| :-------- | :---------------------------------------- |
+| `slinky`  | Manage dotfile symlinks                   |
+| `this`    | View system info                          |
+| `unpack`  | Install assets in this repo               |
+| `update`  | Check for and install macOS updates       |
 
 ---
 
